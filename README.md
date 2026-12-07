@@ -6,7 +6,7 @@ circles, line equations, and working steps.
 
 ## Requirements
 
-- Java 17 or later
+- Java 25 or later (LTS)
 - Bun 1.2.20 or later
 - A Supabase project for persistent accounts and saved history
 
